@@ -35,6 +35,10 @@ const $btns = document.querySelectorAll(".carousel-btn");
 
 let actualBtn = 0;
 
+document.addEventListener("DOMContentLoaded", () => {
+	interval();
+});
+
 for (let i = 0; i < $btns.length; i++) {
 	$btns[i].addEventListener("click", () => {
 		changeActualButton(i);
@@ -65,10 +69,6 @@ function interval() {
 		}
 	}, 2500);
 }
-
-document.addEventListener("DOMContentLoaded", () => {
-	interval();
-});
 
 function resetInterval() {
 	let i = 0;
